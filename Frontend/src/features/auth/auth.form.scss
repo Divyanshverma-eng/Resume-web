@@ -1,0 +1,41 @@
+main {
+  min-height:100vh;
+  
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  .form-container {
+    display:flex;
+    flex-direction: column;
+    min-width: 300px;
+    gap: 1rem;
+    background-color: #212121;
+    padding: 2rem;
+    border-radius: 0.75rem;
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap:0.75rem;
+    }
+
+    .input-group {
+      display:flex;
+      flex-direction: column;
+      gap: 0.75rem;
+
+      input {
+        border:none;
+        outline:none;
+        padding: 0.75rem 1rem;
+        border-radius: 0.75rem;
+      }
+    }
+  }
+
+  a {
+    text-decoration: none;
+    color:red
+  }
+}
